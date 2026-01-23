@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Catalog-Service" />
+        <option name="gradleJvm" value="corretto-24" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Catalog-Service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Customer-Service" />
+        <option name="gradleJvm" value="corretto-24" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Customer-Service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Inventory-Service" />
+        <option name="gradleJvm" value="corretto-24" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Inventory-Service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Reports-Service" />
+        <option name="gradleJvm" value="corretto-24" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Reports-Service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+      <GradleProjectSettings>
+        <option name="externalProjectPath" value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Sales-Service" />
+        <option name="gradleJvm" value="corretto-24" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/farmacia-back/Proyecto_Farmacia_Microservicios/Sales-Service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

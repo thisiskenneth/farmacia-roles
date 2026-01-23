@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="auth-service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Catalog-Service" options="-parameters" />
+      <module name="Catalog-Service.main" options="-parameters" />
+      <module name="Catalog-Service.test" options="-parameters" />
+      <module name="Customer-Service" options="-parameters" />
+      <module name="Customer-Service.main" options="-parameters" />
+      <module name="Customer-Service.test" options="-parameters" />
+      <module name="Inventory-Service" options="-parameters" />
+      <module name="Inventory-Service.main" options="-parameters" />
+      <module name="Inventory-Service.test" options="-parameters" />
+      <module name="Reports-Service" options="-parameters" />
+      <module name="Reports-Service.main" options="-parameters" />
+      <module name="Reports-Service.test" options="-parameters" />
+      <module name="Sales-Service" options="-parameters" />
+      <module name="Sales-Service.main" options="-parameters" />
+      <module name="Sales-Service.test" options="-parameters" />
+      <module name="auth-service" options="-parameters" />
+    </option>
+  </component>
+</project>

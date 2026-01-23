@@ -1,0 +1,38 @@
+# 0) Login (una sola vez)
+docker login
+
+# 1) Catalog-Service
+cd Catalog-Service
+docker build -t kacortez/farmacia-catalog-service:1.0.0 .
+docker push kacortez/farmacia-catalog-service:1.0.0
+cd ..
+
+# 2) Customer-Service
+cd Customer-Service
+docker build -t kacortez/farmacia-customer-service:1.0.0 .
+docker push kacortez/farmacia-customer-service:1.0.0
+cd ..
+
+# 3) Inventory-Service
+cd Inventory-Service
+docker build -t kacortez/farmacia-inventory-service:1.0.0 .
+docker push kacortez/farmacia-inventory-service:1.0.0
+cd ..
+
+# 4) Sales-Service
+cd Sales-Service
+docker build -t kacortez/farmacia-sales-service:1.0.0 .
+docker push kacortez/farmacia-sales-service:1.0.0
+cd ..
+
+# 5) Reports-Service
+cd Reports-Service
+docker build -t kacortez/farmacia-reports-service:1.0.0 .
+docker push kacortez/farmacia-reports-service:1.0.0
+cd ..
+
+#6) auth-service
+docker build -t kacortez/auth-service:1.0.0 .
+docker push kacortez/auth-service:1.0.0
+
+powershell -ExecutionPolicy Bypass -File .\build-push.ps1 -Tag 1.0.0 -Repo kacortez -Login
