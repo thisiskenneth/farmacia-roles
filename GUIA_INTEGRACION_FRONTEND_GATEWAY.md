@@ -4,7 +4,7 @@ Copia y pega este mensaje para tu compañero:
 
 ---
 
-## 🌐 Actualización: Integración con Gateway
+## 🌐 Actualizacion: Integración con Gateway
 
 Hola! He implementado un **Gateway Service** en el backend que actúa como punto de entrada único para todos los microservicios. Necesito que actualices el frontend para usar el Gateway en lugar de llamar directamente a cada servicio.
 
